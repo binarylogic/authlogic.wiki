@@ -12,3 +12,4 @@ h1. Helpful links
 h1. Authlogic "add on" directory
 
 * [Authlogic OpenID](http://github.com/binarylogic/authlogic_openid)
+* [Authlogic LDAP](http://github.com/binarylogic/authlogic_ldap)
