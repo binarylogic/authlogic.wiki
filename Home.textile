@@ -1,1 +1,6 @@
-Welcome to the authgasm wiki!
+h1. Helpful links
+
+* Documentation: [http://authgasm.rubyforge.org](http://authgasm.rubyforge.org)
+* Authgasm tutorial: coming soon...
+* Live example of the tutorial above (with source): coming soon....
+* Bugs / feature suggestions: [http://binarylogic.lighthouseapp.com/projects/18752-authgasm](http://binarylogic.lighthouseapp.com/projects/18752-authgasm)
