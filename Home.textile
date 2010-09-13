@@ -3,4 +3,6 @@
 * [Tutorial: Reset password with Authlogic the RESTful way](http://www.binarylogic.com/2008/11/16/tutorial-reset-passwords-with-authlogic)
 * [Tutorial: Using OpenID with Authlogic](http://www.binarylogic.com/2008/11/21/tutorial-using-openid-with-authlogic)
 * [Live example of the tutorials above (with source)](http://authlogicexample.binarylogic.com/)
+* [Tutorial: Easily migrate from restful_authentication](http://www.binarylogic.com/2008/11/23/tutorial-easily-migrate-from-restful_authentication-to-authlogic)
+* [Tutorial: Upgrade passwords easily with Authlogic](http://www.binarylogic.com/2008/11/23/tutorial-upgrade-passwords-easily-with-authlogic)
 * [Bugs / feature suggestions](http://binarylogic.lighthouseapp.com/projects/18752-authlogic)
