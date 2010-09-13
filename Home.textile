@@ -1,5 +1,5 @@
 * Documentation: [http://authlogic.rubyforge.org](http://authlogic.rubyforge.org)
-* Authlogic tutorial: [http://www.binarylogic.com/2008/11/3/tutorial-authlogic-basic-setup](http://www.binarylogic.com/2008/11/3/tutorial-authlogic-basic-setup)
-* Authlogic reset password tutorial: [http://www.binarylogic.com/2008/11/16/tutorial-reset-passwords-with-authlogic](http://www.binarylogic.com/2008/11/16/tutorial-reset-passwords-with-authlogic)
+* Tutorial: Authlogic basic setup: [http://www.binarylogic.com/2008/11/3/tutorial-authlogic-basic-setup](http://www.binarylogic.com/2008/11/3/tutorial-authlogic-basic-setup)
+* Tutorial: Reset password with Authlogic the RESTful way: [http://www.binarylogic.com/2008/11/16/tutorial-reset-passwords-with-authlogic](http://www.binarylogic.com/2008/11/16/tutorial-reset-passwords-with-authlogic)
 * Live example of the tutorials above (with source): [http://authlogic_example.binarylogic.com/](http://authlogic_example.binarylogic.com/)
 * Bugs / feature suggestions: [http://binarylogic.lighthouseapp.com/projects/18752-authlogic](http://binarylogic.lighthouseapp.com/projects/18752-authlogic)
