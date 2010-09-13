@@ -1,6 +1,6 @@
 h1. Helpful links
 
-* "Documentation":http://authlogic.rubyforge.org
+* "Documentation":http://rdoc.info/projects/binarylogic/authlogic
 * "Authlogic basic setup example w/ tutorial":http://github.com/binarylogic/authlogic_example/tree/master
 * "Tutorial: Reset password with Authlogic the RESTful way":http://www.binarylogic.com/2008/11/16/tutorial-reset-passwords-with-authlogic
 * "Live example of the tutorials above":http://authlogicexample.binarylogic.com/
@@ -13,3 +13,5 @@ h1. Authlogic "add ons"
 
 * "Authlogic OpenID":http://github.com/binarylogic/authlogic_openid
 * "Authlogic LDAP":http://github.com/binarylogic/authlogic_ldap
+* "Authlogic Facebook Connect":http://github.com/kalasjocke/authlogic_facebook_connect
+* "Authlogic OAuth (twitter)":http://github.com/jrallison/authlogic_oauth
