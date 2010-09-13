@@ -9,7 +9,7 @@ h1. Helpful links
 * [Google group](http://groups.google.com/group/authlogic)
 * [Bugs / feature suggestions](http://binarylogic.lighthouseapp.com/projects/18752-authlogic)
 
-h1. Authlogic "add on" directory
+h1. Authlogic "add ons"
 
 * [Authlogic OpenID](http://github.com/binarylogic/authlogic_openid)
 * [Authlogic LDAP](http://github.com/binarylogic/authlogic_ldap)
