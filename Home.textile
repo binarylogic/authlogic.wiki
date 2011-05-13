@@ -8,6 +8,7 @@ h1. Helpful links
 * "Tutorial: Upgrade passwords easily with Authlogic":http://www.binarylogic.com/2008/11/23/tutorial-upgrade-passwords-easily-with-authlogic
 * "Google group":http://groups.google.com/group/authlogic
 * "Bugs / feature suggestions":http://binarylogic.lighthouseapp.com/projects/18752-authlogic
+* "Gist how to use Authlogic with JSON":https://gist.github.com/937368
 
 h1. Authlogic "add ons"
 
