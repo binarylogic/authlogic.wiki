@@ -9,6 +9,7 @@ h1. Helpful links
 * "Google group":http://groups.google.com/group/authlogic
 * "Bugs / feature suggestions":http://binarylogic.lighthouseapp.com/projects/18752-authlogic
 * "Gist how to use Authlogic with JSON":https://gist.github.com/937368
+* "Authlogic generators in Rails 3":http://tech.gregorymazurek.com/2011/01/03/rails-3-authlogic-could-not-find-generator-session
 
 h1. Authlogic "add ons"
 
