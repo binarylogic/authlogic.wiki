@@ -1,6 +1,6 @@
 h1. Helpful links
 
-* "Documentation":http://rdoc.info/projects/binarylogic/authlogic
+* "Documentation":http://rubydoc.info/gems/authlogic/frames
 * "Authlogic basic setup example w/ tutorial":http://github.com/binarylogic/authlogic_example/tree/master
 * "Tutorial: Reset password with Authlogic the RESTful way":http://www.binarylogic.com/2008/11/16/tutorial-reset-passwords-with-authlogic
 * "Live example of the tutorials above":http://authlogicexample.binarylogic.com/
