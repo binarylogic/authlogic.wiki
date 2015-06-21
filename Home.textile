@@ -9,7 +9,7 @@ h1. Helpful links
 * "Google group":http://groups.google.com/group/authlogic
 * "Bugs / feature suggestions":http://binarylogic.lighthouseapp.com/projects/18752-authlogic
 * "Gist how to use Authlogic with JSON":https://gist.github.com/937368
-* "Authlogic generators in Rails 3":https://web.archive.org/web/20130303084259/http://tech.gregorymazurek.com/2011/01/03/rails-3-authlogic-could-not-find-generator-session/
+* "Authlogic generators in Rails 3":https://web.archive.org/web/20130303084259/http://tech.gregorymazurek.com/2011/01/03/rails-3-authlogic-could-not-find-generator-session/ (the generator [was removed](https://github.com/binarylogic/authlogic/commit/c2ef11b311609ec46335085ffa67c15925f8330a) in Authlogic v3.2.0)
 * "Using Authlogic with omniauth-facebook":https://github.com/binarylogic/authlogic/wiki/Authlogic-Omniauth-Facebook
 
 h1. Authlogic "add ons"
