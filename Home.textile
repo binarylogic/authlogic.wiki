@@ -1,17 +1,16 @@
 h1. Helpful links
 
-* "Documentation":http://rubydoc.info/gems/authlogic/frames
-* "Authlogic basic setup example w/ tutorial":http://github.com/binarylogic/authlogic_example/tree/master
-* "Live example of the tutorials above":http://authlogicexample.binarylogic.com/
-* "Tutorial: Easily migrate from restful_authentication":http://www.binarylogic.com/2008/11/23/tutorial-easily-migrate-from-restful_authentication-to-authlogic
-* "Tutorial: Upgrade passwords easily with Authlogic":http://www.binarylogic.com/2008/11/23/tutorial-upgrade-passwords-easily-with-authlogic
+* "Documentation":https://rubydoc.info/gems/authlogic/frames
+* "Authlogic basic setup example w/ tutorial":https://github.com/binarylogic/authlogic_example/tree/master
+* "Tutorial: Easily migrate from restful_authentication":https://web.archive.org/web/20090315173719/http://www.binarylogic.com/2008/11/23/tutorial-easily-migrate-from-restful_authentication-to-authlogic
+* "Tutorial: Upgrade passwords easily with Authlogic":https://web.archive.org/web/20090308112804/http://binarylogic.com/2008/11/23/tutorial-upgrade-passwords-easily-with-authlogic
 * "Gist how to use Authlogic with JSON":https://gist.github.com/937368
 * "Using Authlogic with omniauth-facebook":https://github.com/binarylogic/authlogic/wiki/Authlogic-Omniauth-Facebook
 * "any_login gem for a quick login as any user in system":https://github.com/igorkasyanchuk/any_login 
 
 h1. Authlogic "add ons"
 
-* "Authlogic OpenID":http://github.com/binarylogic/authlogic_openid
-* "Authlogic LDAP":http://github.com/binarylogic/authlogic_ldap
-* "Authlogic Facebook Connect":http://github.com/kalasjocke/authlogic_facebook_connect
-* "Authlogic OAuth (twitter)":http://github.com/jrallison/authlogic_oauth
+* "Authlogic OpenID":https://github.com/binarylogic/authlogic_openid
+* "Authlogic LDAP":https://github.com/binarylogic/authlogic_ldap
+* "Authlogic Facebook Connect":https://github.com/kalasjocke/authlogic_facebook_connect
+* "Authlogic OAuth (twitter)":https://github.com/jrallison/authlogic_oauth
